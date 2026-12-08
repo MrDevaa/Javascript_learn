@@ -16,7 +16,7 @@
                     if (arguments.length != 1) {
                         throw new Error('Object.create implementation only accepts on parameter');
                     }
-                    F.prototype = 0
+                    F.prototype = O // (était "0" zéro : bug, il faut la lettre O = l'objet parent)
                     return new F ()
                 }
             })()
