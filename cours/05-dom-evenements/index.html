@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leçon 05 — DOM et événements</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+    .actif { color: crimson; }
+    .carte { border: 1px solid #ccc; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+    li { cursor: pointer; }
+    li.fait { text-decoration: line-through; opacity: .5; }
+  </style>
+  <!-- defer : le script attend que le HTML soit chargé -->
+  <script src="lecon.js" defer></script>
+</head>
+<body>
+  <h1 id="titre">Leçon 05 — Le DOM</h1>
+  <p>Ouvre ce fichier dans ton navigateur, puis la console (F12) et lis <code>lecon.js</code>.</p>
+
+  <div class="carte">
+    <p id="compteur">Clics : 0</p>
+    <button id="btn">Clique-moi</button>
+    <button id="btn-couleur">Changer la couleur du titre</button>
+  </div>
+
+  <div class="carte">
+    <form id="form-salut">
+      <input name="prenom" placeholder="Ton prénom" required>
+      <button>Valider</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <div class="carte">
+    <p>Clique sur un élément (délégation d'événements) :</p>
+    <ul id="liste">
+      <li>Apprendre les variables</li>
+      <li>Apprendre les fonctions</li>
+      <li>Apprendre la POO</li>
+    </ul>
+  </div>
+
+  <p><a href="exercice.html">➡️ Passer à l'exercice</a></p>
+</body>
+</html>

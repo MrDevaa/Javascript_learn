@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercice 05 — Liste de tâches</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+    li { cursor: pointer; padding: .25rem 0; }
+    li.fait { text-decoration: line-through; opacity: .5; }
+  </style>
+  <!-- Pour voir la correction, remplace exercice.js par solution.js -->
+  <script src="exercice.js" defer></script>
+</head>
+<body>
+  <h1>Ma liste de tâches</h1>
+  <form id="form">
+    <input id="champ" placeholder="Nouvelle tâche" required>
+    <button>Ajouter</button>
+  </form>
+  <p id="resume">0 tâche(s)</p>
+  <ul id="taches"></ul>
+</body>
+</html>
